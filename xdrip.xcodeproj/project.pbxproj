@@ -7,6 +7,16 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		1B2E00010000000000000001 /* Libre2HistoryDecoder.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000001 /* Libre2HistoryDecoder.swift */; };
+		1B2E0001000000000000000A /* LibreViewInsulinStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E0002000000000000000A /* LibreViewInsulinStore.swift */; };
+		1B2E00010000000000000009 /* LibreViewInsulinDose.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000009 /* LibreViewInsulinDose.swift */; };
+		1B2E00010000000000000002 /* LibreViewClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000002 /* LibreViewClient.swift */; };
+		1B2E00010000000000000003 /* LibreViewHistoryReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000003 /* LibreViewHistoryReading.swift */; };
+		1B2E00010000000000000004 /* LibreViewPayload.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000004 /* LibreViewPayload.swift */; };
+		1B2E00010000000000000005 /* LibreViewUploadManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000005 /* LibreViewUploadManager.swift */; };
+		1B2E00010000000000000006 /* LibreViewUploadStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000006 /* LibreViewUploadStore.swift */; };
+		1B2E00010000000000000007 /* LibreViewUploadSettings.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000007 /* LibreViewUploadSettings.swift */; };
+		1B2E00010000000000000008 /* LibreViewUploadTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1B2E00020000000000000008 /* LibreViewUploadTests.swift */; };
 		D17EC7440000000000000018 /* CareSensTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17EC7440000000000000017 /* CareSensTests.swift */; };
 		D17EC7440000000000000016 /* CareSensViews.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17EC7440000000000000015 /* CareSensViews.swift */; };
 		D17EC7440000000000000014 /* CareSensReading.swift in Sources */ = {isa = PBXBuildFile; fileRef = D17EC7440000000000000013 /* CareSensReading.swift */; };
@@ -1146,6 +1156,16 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
+		1B2E00020000000000000001 /* Libre2HistoryDecoder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Libre2HistoryDecoder.swift; sourceTree = "<group>"; };
+		1B2E0002000000000000000A /* LibreViewInsulinStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewInsulinStore.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000009 /* LibreViewInsulinDose.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewInsulinDose.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000002 /* LibreViewClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewClient.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000003 /* LibreViewHistoryReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewHistoryReading.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000004 /* LibreViewPayload.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewPayload.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000005 /* LibreViewUploadManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewUploadManager.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000006 /* LibreViewUploadStore.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewUploadStore.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000007 /* LibreViewUploadSettings.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewUploadSettings.swift; sourceTree = "<group>"; };
+		1B2E00020000000000000008 /* LibreViewUploadTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibreViewUploadTests.swift; sourceTree = "<group>"; };
 		D17EC7440000000000000017 /* CareSensTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareSensTests.swift; sourceTree = "<group>"; };
 		D17EC7440000000000000015 /* CareSensViews.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareSensViews.swift; sourceTree = "<group>"; };
 		D17EC7440000000000000013 /* CareSensReading.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CareSensReading.swift; sourceTree = "<group>"; };
@@ -2513,6 +2533,21 @@
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
+		1B2E00030000000000000001 /* LibreView */ = {
+			isa = PBXGroup;
+			children = (
+				1B2E00020000000000000001 /* Libre2HistoryDecoder.swift */,
+				1B2E0002000000000000000A /* LibreViewInsulinStore.swift */,
+				1B2E00020000000000000009 /* LibreViewInsulinDose.swift */,
+				1B2E00020000000000000002 /* LibreViewClient.swift */,
+				1B2E00020000000000000003 /* LibreViewHistoryReading.swift */,
+				1B2E00020000000000000004 /* LibreViewPayload.swift */,
+				1B2E00020000000000000005 /* LibreViewUploadManager.swift */,
+				1B2E00020000000000000006 /* LibreViewUploadStore.swift */,
+			);
+			path = LibreView;
+			sourceTree = "<group>";
+		};
 		D17EC7440000000000000010 /* CareSens */ = {
 			isa = PBXGroup;
 			children = (
@@ -3131,6 +3166,7 @@
 				FBA100030000000000000001 /* FollowerBackgroundKeepAliveManagerTests.swift */,
 				A40000020000000000000001 /* FollowerSettingsTests.swift */,
 				A41000020000000000000001 /* DexcomShareUploadTests.swift */,
+				1B2E00020000000000000008 /* LibreViewUploadTests.swift */,
 				4F2800123004000100000001 /* GlucoseChartYAxisRetentionTests.swift */,
 				5A0100033015000100000001 /* GlucoseRangeDistributionTests.swift */,
 				5A0921013015000100000001 /* GMIStatisticsTests.swift */,
@@ -3176,6 +3212,7 @@
 				47DB06C12A6FC02200267BE3 /* SettingsViewDataSourceSettingsViewModel.swift */,
 				F8A1584C22ECA445007F5B5D /* SettingsViewDevelopmentSettingsViewModel.swift */,
 				F8B3A839227F090D004BA588 /* SettingsViewDexcomShareSettingsViewModel.swift */,
+				1B2E00020000000000000007 /* LibreViewUploadSettings.swift */,
 				F8B3A83C227F090D004BA588 /* SettingsViewHealthKitSettingsViewModel.swift */,
 				F8D0587B24BCB570008C8734 /* SettingsViewHomeScreenSettingsViewModel.swift */,
 				D41F32912827240E00861B3D /* SettingsViewHousekeeperSettingsViewModel.swift */,
@@ -3513,6 +3550,7 @@
 				F227BF1A2B9E425800CEEAAD /* ContactImage */,
 				F821CF4D229BF43A005C1E43 /* CoreData */,
 				F81D6D4622BD5F43005EFAE2 /* DexcomShare */,
+				1B2E00030000000000000001 /* LibreView */,
 				47DB06CC2A7013EF00267BE3 /* Followers */,
 				F821CF9122ADB064005C1E43 /* HealthKit */,
 				47DB06DB2A7136E900267BE3 /* LibreLinkUp */,
@@ -5221,6 +5259,7 @@
 				4F2800013004000100000001 /* RootHomeInteractionTests.swift in Sources */,
 				A40000010000000000000001 /* FollowerSettingsTests.swift in Sources */,
 				A41000010000000000000001 /* DexcomShareUploadTests.swift in Sources */,
+				1B2E00010000000000000008 /* LibreViewUploadTests.swift in Sources */,
 				4F2600013002000200000001 /* SensorNoisePersistenceTests.swift in Sources */,
 				377EBC0A484BFC8EA77C623C /* CareLinkTests.swift in Sources */,
 				0A51F9C534B04BD682E1EF4D /* xDrip Tests/TherapyMetricsTests.swift in Sources */,
@@ -5354,6 +5393,15 @@
 				F8A1585122EDB597007F5B5D /* ConstantsBGGraphBuilder.swift in Sources */,
 				F8CCBB4F2D1B6DF900F14867 /* LandscapeValueView.swift in Sources */,
 				F81D6D4822BD5F62005EFAE2 /* DexcomShareUploadManager.swift in Sources */,
+				1B2E00010000000000000001 /* Libre2HistoryDecoder.swift in Sources */,
+				1B2E0001000000000000000A /* LibreViewInsulinStore.swift in Sources */,
+				1B2E00010000000000000009 /* LibreViewInsulinDose.swift in Sources */,
+				1B2E00010000000000000002 /* LibreViewClient.swift in Sources */,
+				1B2E00010000000000000003 /* LibreViewHistoryReading.swift in Sources */,
+				1B2E00010000000000000004 /* LibreViewPayload.swift in Sources */,
+				1B2E00010000000000000005 /* LibreViewUploadManager.swift in Sources */,
+				1B2E00010000000000000006 /* LibreViewUploadStore.swift in Sources */,
+				1B2E00010000000000000007 /* LibreViewUploadSettings.swift in Sources */,
 				F8C9784D2428052E00A09483 /* CGMSensorType.swift in Sources */,
 				F8A1586B22EDB967007F5B5D /* ConstantsMaster.swift in Sources */,
 				47DB06D02A70141E00267BE3 /* FollowerDataSourceType.swift in Sources */,

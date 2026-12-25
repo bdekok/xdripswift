@@ -762,6 +762,13 @@ struct SettingsViewGroupedSettingsViewModel: SettingsViewModelProtocol, Settings
                     }
                 ),
                 SettingsGroupedRow(
+                    id: "sharingServices.libreView",
+                    title: LibreViewUploadSettings.title,
+                    detail: { MainActor.assumeIsolated { LibreViewUploadSettings.summary } },
+                    detailIndicator: { MainActor.assumeIsolated { LibreViewUploadSettings.indicator } },
+                    settingsScreen: { MainActor.assumeIsolated { LibreViewUploadSettings.screen() } }
+                ),
+                SettingsGroupedRow(
                     id: "sharingServices.healthKit",
                     title: Texts_SettingsView.sectionTitleHealthKit,
                     detail: {

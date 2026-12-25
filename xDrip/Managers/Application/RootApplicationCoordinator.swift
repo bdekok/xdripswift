@@ -873,6 +873,8 @@ import AppIntents
             self.presentAlert(title: title, message: message)
         })
         dexcomShareUploadManager?.uploadLatestBgReadings(lastConnectionStatusChangeTimeStamp: lastConnectionStatusChangeTimeStamp())
+
+        LibreViewUploadManager.shared.penRecordsSince = { LibreViewPenRecord.recent(in: coreDataManager, since: $0) }
         
         /// will be called by BluetoothPeripheralManager if cgmTransmitterType changed and/or webOOPEnabled value changed
         /// - function to be used in BluetoothPeripheralManager init function, and also immediately after having initiliazed BluetoothPeripheralManager (it will not get called from within BluetoothPeripheralManager because didSet function is not called from init

@@ -130,6 +130,8 @@ enum ConstantsLog {
     /// dexcom share upload manager
     static let categoryDexcomShareUploadManager =           "DexcomShareUploadManager      "
     
+    static let categoryLibreViewUploadManager =             "LibreViewUploadManager        "
+
     /// SettingsViewDexcomShareUploadSettingsViewModel
     static let categorySettingsViewDexcomShareUploadSettingsViewModel = 
                                                             "DexcomShareUploadSettngsVwMdl " // spell to fit available space

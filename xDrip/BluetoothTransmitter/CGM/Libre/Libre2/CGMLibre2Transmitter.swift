@@ -745,7 +745,27 @@ class CGMLibre2Transmitter: BluetoothTransmitter, CGMTransmitter {
         var copy = parsedBLEData.bleGlucose
         cgmTransmitterDelegate?.cgmTransmitterInfoReceived(glucoseData: &copy, transmitterBatteryInfo: nil, sensorAge: TimeInterval(minutes: Double(parsedBLEData.sensorTimeInMinutes)))
         cGMLibre2TransmitterDelegate?.received(sensorTimeInMinutes: Int(parsedBLEData.sensorTimeInMinutes), from: self)
+        #if os(iOS)
+        // The parser returns no readings when an expired sensor keeps repeating its last values.
+        if !parsedBLEData.bleGlucose.isEmpty { shareHistoryWithLibreView(decryptedFrame, receivedAt: frameArrivalDate) }
+        #endif
     }
+
+    #if os(iOS)
+    private func shareHistoryWithLibreView(_ decryptedFrame: Data, receivedAt: Date) {
+        MainActor.assumeIsolated {
+            guard LibreViewUploadManager.shared.isEnabled,
+                  let serialNumber = runOnCentralQueueSync({ sensorSerialNumber }),
+                  let algorithmParameters = UserDefaults.standard.libre1DerivedAlgorithmParameters else { return }
+            LibreViewUploadManager.shared.receive(Libre2HistoryDecoder.readings(
+                decryptedFrame: decryptedFrame,
+                serialNumber: serialNumber,
+                algorithmParameters: algorithmParameters,
+                receivedAt: receivedAt
+            ))
+        }
+    }
+    #endif
 
     private func formatted(_ value: TimeInterval?) -> String {
         guard let value else { return "n/a" }
